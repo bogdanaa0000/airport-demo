@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Airport Service — Сопровождение и Трансферы</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">Airport<span class="accent">Service</span></div>
+      <nav class="nav">
+        <a href="#services">Услуги</a>
+        <a href="#booking">Бронирование</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Персонализированное сопровождение и трансферы</h1>
+        <p>Комфорт, безопасность и пунктуальность на каждом этапе вашего путешествия.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#services">Посмотреть услуги</a>
+          <a class="btn ghost" href="#booking">Забронировать сопровождение</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="container services">
+      <h2>Наши услуги</h2>
+      <div class="cards">
+        <div class="card">
+          <h3>Сопровождение в аэропорту</h3>
+          <p>Fast-track, сопровождение по терминалам, помощь с паспортным контролем.</p>
+          <a class="small-btn" href="#booking">Забронировать</a>
+        </div>
+        <div class="card">
+          <h3>Трансфер</h3>
+          <p>Комфортные автомобили для поездок по Лазурному берегу и не только. Связь с оператором в мессенджере.</p>
+          <div class="messengers">
+            <a class="msg" href="https://wa.me/00000000000" target="_blank">WhatsApp</a>
+            <a class="msg" href="https://t.me/yourmanager" target="_blank">Telegram</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="booking" class="container booking">
+      <h2>Бронирование сопровождения</h2>
+      <form id="bookingForm" class="form">
+        <div class="row">
+          <label>Рейс (Airline + номер)<input name="flight" required></label>
+          <label>Дата и время<input type="datetime-local" name="datetime" required></label>
+        </div>
+        <div class="row">
+          <label>Количество людей<input type="number" name="people" min="1" value="1" required></label>
+          <label>Багаж (ед.)<input type="number" name="bags" min="0" value="1" required></label>
+        </div>
+        <label>ФИО клиента<input name="name" required></label>
+        <label>Телефон<input name="phone" required></label>
+        <label>Email<input type="email" name="email" required></label>
+
+        <label class="agree"><input type="checkbox" name="agree" required> Я согласен(на) на обработку персональных данных</label>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Оформить и оплатить (пример)</button>
+        </div>
+
+        <p class="note">После отправки — на почту придёт подтверждение (демо), администратор получит дубликат.</p>
+      </form>
+    </section>
+
+    <section id="contacts" class="container contacts">
+      <h2>Контакты</h2>
+      <p>Офис: Nice, France</p>
+      <p>Телефон: +33 6 12 34 56 78</p>
+      <p>Email: info@airportservice.example</p>
+      <div class="mess-inline">
+        <a class="msg" href="https://wa.me/00000000000" target="_blank">WhatsApp</a>
+        <a class="msg" href="https://t.me/yourmanager" target="_blank">Telegram</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Airport Service — все права защищены.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
